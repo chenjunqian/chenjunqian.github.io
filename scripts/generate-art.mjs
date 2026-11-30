@@ -1,4 +1,5 @@
 // Generates the cover artwork, favicon and project mark as deterministic SVG.
+// AI-illustrated covers (e.g. cordis-analyst-and-learning.jpg) are not made here.
 // Run with: node scripts/generate-art.mjs
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
