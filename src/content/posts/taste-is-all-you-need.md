@@ -9,7 +9,7 @@ cover: "/images/covers/taste-is-all-you-need.jpg"
 coverAlt: "Editorial isometric illustration on warm off-white paper: an orderly grid of identical blank cool-gray cubes fills the left side, while on the right a single cube is transformed into a detailed miniature world of terracotta cliffs, a curving stone bridge, and sunlit ochre buildings beside a closed dark-indigo clothbound book and a brass drafting compass"
 coverWidth: 1600
 coverHeight: 900
-featured: false               # true pins it into the hero card on the home page
+featured: true                # true pins it into the hero card on the home page
 draft: false                  # true keeps it out of production builds (still visible in dev)
 ---
 
